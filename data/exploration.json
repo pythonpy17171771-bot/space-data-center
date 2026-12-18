@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:30:26.657472+00:00",
+  "updated_at": "2026-12-18T04:55:15.945075+00:00",
   "source": "Launch Library 2 / The Space Devs",
   "source_url": "https://ll.thespacedevs.com/docs/",
   "missions": [
@@ -8,8 +8,8 @@
       "description": "NASA 상업 유인 프로그램의 스타라이너 첫 정규 비행입니다. 시스템 개선 사항을 검증하고 국제우주정거장에 필요한 화물을 운반합니다.",
       "icon": "🚀",
       "agency": "기관 정보 없음",
-      "launch_date": "2027-01-14T00:00:00Z",
-      "status": "To Be Determined",
+      "launch_date": "2027-01-19T19:35:00Z",
+      "status": "To Be Confirmed",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/"
     },
     {
