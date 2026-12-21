@@ -1,9 +1,9 @@
 {
-    "latitude": -9.601216244415,
-    "longitude": 129.19477362573,
-    "altitude": 416.01654205248,
-    "velocity": 27590.584660241,
+    "latitude": 46.72505831244,
+    "longitude": 52.527996592417,
+    "altitude": 418.18919668461,
+    "velocity": 27605.473872233,
     "visibility": "daylight",
-    "timestamp": "2026-12-20T04:36:37.690779+00:00",
+    "timestamp": "2026-12-21T05:01:33.761382+00:00",
     "source": "https://api.wheretheiss.at/v1/satellites/25544"
 }
