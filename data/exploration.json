@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:29:55.941581+00:00",
+  "updated_at": "2026-12-27T05:18:42.564984+00:00",
   "source": "Launch Library 2 / The Space Devs",
   "source_url": "https://ll.thespacedevs.com/docs/",
   "missions": [
@@ -10,7 +10,7 @@
       "agency": "기관 정보 없음",
       "launch_date": "2027-01-19T19:35:00Z",
       "status": "To Be Confirmed",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/"
     },
     {
       "name": "Aspera",
@@ -19,14 +19,14 @@
       "agency": "National Aeronautics and Space Administration",
       "launch_date": "2027-01-29T00:00:00Z",
       "status": "To Be Determined",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/"
     },
     {
       "name": "그리핀 미션 1",
       "description": "애스트로보틱의 그리핀 달 착륙선과 엔진을 검증하는 임무입니다. 아스트로랩의 달 탐사 로버 FLIP를 탑재할 예정입니다.",
       "icon": "🌕",
       "agency": "Voyager Technologies",
-      "launch_date": "2027-01-31T00:00:00Z",
+      "launch_date": "2027-02-28T00:00:00Z",
       "status": "To Be Determined",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/"
     },
