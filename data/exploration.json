@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:18:42.564984+00:00",
+  "updated_at": "2026-12-28T05:49:26.570137+00:00",
   "source": "Launch Library 2 / The Space Devs",
   "source_url": "https://ll.thespacedevs.com/docs/",
   "missions": [
@@ -64,7 +64,7 @@
       "agency": "European Space Agency",
       "launch_date": "2027-03-31T00:00:00Z",
       "status": "To Be Determined",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/526b4a0f-f0c9-4a20-9066-e9fc8c79307b/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/526b4a0f-f0c9-4a20-9066-e9fc8c79307b/?format=json"
     },
     {
       "name": "Crew-14",
