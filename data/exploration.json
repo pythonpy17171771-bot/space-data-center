@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:49:26.570137+00:00",
+  "updated_at": "2026-12-29T06:48:19.553728+00:00",
   "source": "Launch Library 2 / The Space Devs",
   "source_url": "https://ll.thespacedevs.com/docs/",
   "missions": [
@@ -10,7 +10,7 @@
       "agency": "기관 정보 없음",
       "launch_date": "2027-01-19T19:35:00Z",
       "status": "To Be Confirmed",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json"
     },
     {
       "name": "Aspera",
@@ -19,7 +19,7 @@
       "agency": "National Aeronautics and Space Administration",
       "launch_date": "2027-01-29T00:00:00Z",
       "status": "To Be Determined",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/?format=json"
     },
     {
       "name": "그리핀 미션 1",
@@ -32,7 +32,7 @@
     },
     {
       "name": "Nova-C IM-3",
-      "description": "This is the third mission to the Moon for Intuitive Machines with its Nova-C lunar lander. It is to deliver 130 kg of payloads to the lunar surface. This mission also includes a rideshare possibility due to available excess capacity on the launch vehicle.",
+      "description": "This is the third mission to the Moon for Intuitive Machines with its Nova-C lunar lander. It is to deliver 130 kg of payloads to the lunar surface.\r\n\r\nThe launch will also carry Altus-1, Intuitive Machines' first lunar data‑relay satellite designed to relay data between Earth and landers on the Moon's surface. It will also carry 3 NASA payloads.",
       "icon": "🌕",
       "agency": "Intuitive Machines",
       "launch_date": "2027-03-31T00:00:00Z",
@@ -58,15 +58,6 @@
       "url": "https://ll.thespacedevs.com/2.3.0/launches/4cc61288-6f94-41de-8fd5-7fe4d72aedfb/"
     },
     {
-      "name": "PLATO",
-      "description": "Plato, for PLAnetary Transits and Oscillations of stars, is a European Space Agency (ESA) mission with 26 cameras to study terrestrial exoplanets in orbits up to the habitable zone of Sun-like stars. Its goal is to measure the sizes of exoplanets and discover exomoons and rings around them, as well as characterise planets' host stars by studying tiny light variations in the starlight it receives.",
-      "icon": "🌕",
-      "agency": "European Space Agency",
-      "launch_date": "2027-03-31T00:00:00Z",
-      "status": "To Be Determined",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/526b4a0f-f0c9-4a20-9066-e9fc8c79307b/?format=json"
-    },
-    {
       "name": "Crew-14",
       "description": "SpaceX Crew-14 is the fourteenth crewed operational flight of a Crew Dragon spacecraft to the International Space Station as part of NASA's Commercial Crew Program.",
       "icon": "🚀",
@@ -74,6 +65,15 @@
       "launch_date": "2027-03-31T00:00:00Z",
       "status": "To Be Determined",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/a5556e79-a01f-48c6-b822-69bbadb4460d/"
+    },
+    {
+      "name": "TSIS-2",
+      "description": "The Total and Spectral Solar Irradiance Sensor 2 (TSIS-2) is a satellite designed by NASA to measure the Sun's energy input to Earth. TSIS-2 comprises two instruments, the Total Irradiance Monitor (TIM), and the spectral Irradiance Monitor (SIM). TIM measures total brightness and SIM measures spectral irradiance over a wavelength range that includes 96% of the energy in the solar spectrum. Both instruments are similar to those used for the TSIS-1 mission onboard the International Space Station.",
+      "icon": "🚀",
+      "agency": "기관 정보 없음",
+      "launch_date": "2027-03-31T00:00:00Z",
+      "status": "To Be Determined",
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/eda0f3bb-3a5e-438f-bdba-9dab2a86c281/"
     }
   ]
 }
