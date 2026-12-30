@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:48:19.553728+00:00",
+  "updated_at": "2026-12-30T05:52:25.786512+00:00",
   "source": "Launch Library 2 / The Space Devs",
   "source_url": "https://ll.thespacedevs.com/docs/",
   "missions": [
@@ -9,7 +9,7 @@
       "icon": "🚀",
       "agency": "기관 정보 없음",
       "launch_date": "2027-01-19T19:35:00Z",
-      "status": "To Be Confirmed",
+      "status": "Go for Launch",
       "url": "https://ll.thespacedevs.com/2.3.0/launches/07e945c1-2ec6-4d29-a500-1afbe920440f/?format=json"
     },
     {
@@ -19,7 +19,7 @@
       "agency": "National Aeronautics and Space Administration",
       "launch_date": "2027-01-29T00:00:00Z",
       "status": "To Be Determined",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/?format=json"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0d6ad64c-3aed-4041-b095-e1d951bc6d29/"
     },
     {
       "name": "그리핀 미션 1",
@@ -46,7 +46,7 @@
       "agency": "National Aeronautics and Space Administration, Russian Federal Space Agency (ROSCOSMOS)",
       "launch_date": "2027-03-31T00:00:00Z",
       "status": "To Be Determined",
-      "url": "https://ll.thespacedevs.com/2.3.0/launches/0c69c87a-a253-4cdd-b83f-f434ff0f666b/"
+      "url": "https://ll.thespacedevs.com/2.3.0/launches/0c69c87a-a253-4cdd-b83f-f434ff0f666b/?format=json"
     },
     {
       "name": "Haven-1",
